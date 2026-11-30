@@ -33,7 +33,7 @@ Publication Years: [2025](#jump2025) [2024](#jump2024), [2023](#jump2023), [2022
 
 ### <span id="jump2026">2026</span>
 
-1. Youxi Qu (硕士生), Xicheng Lou<sup>\*</sup>, Hongying Meng, Zhangyong Li, Jianlin Wang, Kunpeng Mao, **Xinwei Li<sup>\*</sup>**, "EEG-DBNet: A Dual-Branch Framework for Temporal-Spectral Representation Learning of Motor Imagery Electroencephalography", Brain Informatics, 2026. 
+1. Youxi Qu (硕士生), Xicheng Lou<sup>\*</sup>, Hongying Meng, Zhangyong Li, Jianlin Wang, Kunpeng Mao, **Xinwei Li<sup>\*</sup>**, "EEG-DBNet: A Dual-Branch Framework for Temporal-Spectral Representation Learning of Motor Imagery Electroencephalography", Brain Informatics, 2026, 13: 33. 
 2. Guohong Geng (硕士生), Guomei Xu, Shuyu Li, Zhiyuan Zhu, Zhichao Liu, Yanping Liu, Xuetong Wang, **Xinwei Li<sup>\*</sup>**, "Identifying Two Biotypes of Autism Using Individual-Specific Functional Connectivity", Journal of Autism and Developmental Disorders, 2026.
 3. Xicheng Lou (博士生), **Xinwei Li<sup>\*</sup>**, Hongying Meng, Jun Hu, Peiyang Li, Jiazhang Yang, Zhangyong Li*, "EEG-GANet: Simulating Electroencephalogram Data to Address Sample Imbalance in P300 Speller", Tsinghua Science and Technology, 2026, 31: 6.
 4. Xuanqi Zhang (本科生), Jia Wu, Yue She , Xinyang Li , Hao Li , Xiaoxia Duan , Zhangyong Li, **Xinwei Li***, Yamei Luo\*, Lisha Zhong\*, "Examination-Based Hypertension Screening and BP-Control Trajectory Phenotyping for Community Hypertension Management in China", npj Digital Public Health, 2026, Accepted.
